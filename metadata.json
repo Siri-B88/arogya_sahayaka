@@ -1,0 +1,6 @@
+{
+  "name": "ಆರೋಗ್ಯ ಸಹಾಯಕ — Kannada AI Hospital Appointment Booking",
+  "description": "Kannada-first AI-powered hospital appointment booking platform using Sarvam AI and Firebase.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
